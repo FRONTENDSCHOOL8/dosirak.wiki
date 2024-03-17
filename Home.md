@@ -1,4 +1,4 @@
-# 🦁 한끼도시락 Wiki
+### 🦁 한끼도시락 Wiki
 ![image](https://github.com/FRONTENDSCHOOL8/dosirak/assets/46062634/68094e37-460b-4f7c-a27b-9a5a6bc7e9c0)
 
 | 멋쟁이사자처럼 8기 파이널 6조 - 탕수육 팀입니다.
